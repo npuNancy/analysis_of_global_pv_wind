@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 7,
+    "exemptions": 1
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 518.740157480315,
+      "height_pt": 221.10236220472444
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          32.0,
+          134.10236220472444,
+          151.0,
+          202.10236220472444
+        ],
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          12.000000000000004,
+          213.10236220472447
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          185.0,
+          134.10236220472444,
+          304.0,
+          202.10236220472444
+        ],
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          165.00000000000003,
+          213.10236220472447
+        ]
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          338.0,
+          134.1030566491689,
+          511.0,
+          202.10166776028004
+        ],
+        "panel_label": "c",
+        "panel_label_anchor_pt": [
+          318.0,
+          213.10144308707743
+        ]
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          32.0,
+          31.102362204724418,
+          151.0,
+          99.10236220472443
+        ],
+        "panel_label": "d",
+        "panel_label_anchor_pt": [
+          12.000000000000004,
+          110.10236220472443
+        ]
+      },
+      {
+        "id": "e",
+        "bbox_pt": [
+          185.0,
+          31.102362204724418,
+          304.0,
+          99.10236220472443
+        ],
+        "panel_label": "e",
+        "panel_label_anchor_pt": [
+          165.00000000000003,
+          110.10236220472443
+        ]
+      },
+      {
+        "id": "f",
+        "bbox_pt": [
+          338.0,
+          31.102362204724418,
+          511.0,
+          99.10236220472443
+        ],
+        "panel_label": "f",
+        "panel_label_anchor_pt": [
+          318.0,
+          110.10236220472443
+        ]
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "d",
+          "e",
+          "f"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "column-1",
+        "panels": [
+          "a",
+          "d"
+        ]
+      },
+      {
+        "id": "column-2",
+        "panels": [
+          "b",
+          "e"
+        ]
+      },
+      {
+        "id": "column-3",
+        "panels": [
+          "c",
+          "f"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": [
+      {
+        "panels": [
+          "c",
+          "f"
+        ],
+        "checks": [
+          "panel-width"
+        ],
+        "reason": "Wide national comparisons and map geometry require distinct horizontal space."
+      }
+    ]
+  },
+  "findings": []
+}
